@@ -1,0 +1,31 @@
+{
+ "name": "Kur'an-ı Kerim Programı",
+ "short_name": "Kur'an-ı Kerim",
+ "description": "Kur'an-ı Kerim'in Arapça aslı, mealleri ve tefsirleri. Programı hazırlayan: Ramazan Kaya.",
+ "lang": "tr",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "id": "./",
+ "display": "standalone",
+ "background_color": "#143a80",
+ "theme_color": "#143a80",
+ "icons": [
+  {
+   "src": "simge-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "simge-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "simge-maske.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

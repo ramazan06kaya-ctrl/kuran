@@ -1,0 +1,19 @@
+﻿Kur'an-ı Kerim Programı, telefon uygulaması
+Programı hazırlayan: Ramazan Kaya
+
+iPhone bir dosyadan uygulama kurmaya izin vermez. Bu yüzden klasördeki dosyalar bir kez bir web adresine konur, sonra o adres telefonda Ana Ekran'a eklenir.
+
+1) ADRESE KOYMA (bilgisayarda, bir kez)
+   a. ZIP dosyasını bir klasöre çıkarın.
+   b. github.com'da ücretsiz hesap açın.
+   c. Sağ üstteki + işaretinden "New repository" deyin. Adına kuran yazın, "Public" seçin, "Create repository" düğmesine basın.
+   d. "uploading an existing file" bağlantısına (ya da "Add file", "Upload files" yoluna) girin. Çıkardığınız klasörün İÇİNDEKİ her şeyi seçip pencereye sürükleyin, yüklenmesini bekleyip yeşil düğmeyle onaylayın.
+   e. "Settings", sonra sol menüden "Pages" bölümünü açın. "Source" için "Deploy from a branch", "Branch" için "main" seçip kaydedin.
+   f. 10 dakika kadar sonra adresiniz hazırdır: https://KULLANICI-ADINIZ.github.io/kuran/
+
+2) iPHONE'A EKLEME (her telefonda)
+   a. Adresi Safari'de açın.
+   b. Paylaş simgesine, sonra "Ana Ekrana Ekle" seçeneğine dokunun.
+   c. Uygulamayı Ana Ekran'daki simgesinden internete bağlıyken bir kez açın. Sayfanın en altında "İnternet olmadan da açılır" yazınca metinlerin tamamı telefona kaydedilmiş olur.
+
+https ile açılan başka bir sunucunuz varsa dosyaları oraya da koyabilirsiniz.
