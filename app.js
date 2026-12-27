@@ -55,7 +55,7 @@ const kyd = () => { try { localStorage.setItem('kk1', JSON.stringify(S)) } catch
 // ---- Veri. g: âyetin Kur'an'daki genel sırası (1-6236)
 let M, AR;
 const OFF = [0], D = {}, wait = {};
-const getJ = p => PAKET('v/' + p);
+const getJ = p => PAKET(p);
 const yukle = (k, p) => D[k] ? Promise.resolve(D[k]) : wait[k] ||= getJ(p).then(j => D[k] = j).finally(() => delete wait[k]);
 const meal = k => yukle('m:' + k, `d/${k}.json`);
 const hatYukle = () => S.hat === 'md' ? yukle('arm', 'd/ar-medine.json') : Promise.resolve();
